@@ -1,0 +1,23 @@
+{
+  "[project]/components/Envelope.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/Envelope.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/components_72972f24._.js",
+      "static/chunks/components_Envelope_tsx_20d4fc95._.js"
+    ]
+  },
+  "[project]/components/LetterSection.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/LetterSection.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/components_LetterSection_tsx_ce767066._.js",
+      "static/chunks/components_LetterSection_tsx_20d4fc95._.js"
+    ]
+  },
+  "[project]/components/ThankYou.tsx [app-client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/components/ThankYou.tsx [app-client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/components_a4592612._.js",
+      "static/chunks/components_ThankYou_tsx_20d4fc95._.js"
+    ]
+  }
+}
